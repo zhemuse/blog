@@ -1,7 +1,5 @@
 # 如何在工作中使用ai
 
-> 发布于 2025-02-14 · [掘金原文](https://juejin.cn/post/7471104105911779343)
-
 现在市面上有很多编程领域的ai工具，有
 
 - 插件（辅助编程）： github copilot 、 豆包 marscode 、 腾讯ai代码助手（支持满血deepseek r1了）、灵码等
