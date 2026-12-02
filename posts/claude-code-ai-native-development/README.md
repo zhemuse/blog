@@ -1,7 +1,5 @@
 # Claude Code AI 原生开发：从创造者到社区的完整方法论
 
-> 发布于 2026-04-01 · [掘金原文](https://juejin.cn/post/7623357158324174894)
-
 ## Claude Code AI 原生开发：从创造者到社区的完整方法论
 
 ### 创造者 Boris Cherny 的工作流
