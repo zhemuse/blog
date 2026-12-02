@@ -1,11 +1,19 @@
 # 文章目录
 
-| 模块 | 文章 |
-| --- | --- |
-| 技术 | [TanStack Start 企业级前端架构与目录设计](posts/tanstack-start-enterprise-frontend-architecture/README.md) |
-| 技术 | [react 的源码不过是几张图而已](posts/react-source-code-diagrams/README.md) |
-| 技术 | [Claude Code AI 原生开发：从创造者到社区的完整方法论](posts/claude-code-ai-native-development/README.md) |
-| 技术 | [如何在工作中使用ai](posts/using-ai-at-work/README.md) |
-| 技术 | [如何在小程序中使用redux toolkit](posts/redux-toolkit-in-wechat-miniprogram/README.md) |
-| 产品 | 暂无文章 |
-| 自己 | [2023寒冬12月前端面试经历分享，腾讯阿里海康...](posts/frontend-interviews-december-2023/README.md) |
+<table>
+  <thead>
+    <tr><th scope="col">模块</th><th scope="col">文章</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="5">技术</td>
+      <td><a href="posts/tanstack-start-enterprise-frontend-architecture/README.md">TanStack Start 企业级前端架构与目录设计</a></td>
+    </tr>
+    <tr><td><a href="posts/react-source-code-diagrams/README.md">react 的源码不过是几张图而已</a></td></tr>
+    <tr><td><a href="posts/claude-code-ai-native-development/README.md">Claude Code AI 原生开发：从创造者到社区的完整方法论</a></td></tr>
+    <tr><td><a href="posts/using-ai-at-work/README.md">如何在工作中使用ai</a></td></tr>
+    <tr><td><a href="posts/redux-toolkit-in-wechat-miniprogram/README.md">如何在小程序中使用redux toolkit</a></td></tr>
+    <tr><td>产品</td><td>暂无文章</td></tr>
+    <tr><td>自己</td><td><a href="posts/frontend-interviews-december-2023/README.md">2023寒冬12月前端面试经历分享，腾讯阿里海康...</a></td></tr>
+  </tbody>
+</table>
