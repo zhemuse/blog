@@ -1,7 +1,5 @@
 # react 的源码不过是几张图而已
 
-> 发布于 2026-09-02 · [掘金原文](https://juejin.cn/post/7680769769660432410)
-
 最近重新看 React 原理，发现很多东西单独看都不难：
 
 JSX、Element、Fiber、Reconciliation、Diff、Commit、Hooks……
