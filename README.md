@@ -6,9 +6,10 @@
   </thead>
   <tbody>
     <tr>
-      <td rowspan="5">技术</td>
+      <td rowspan="6">技术</td>
       <td><a href="posts/tanstack-start-enterprise-frontend-architecture/README.md">TanStack Start 企业级前端架构与目录设计</a></td>
     </tr>
+    <tr><td><a href="https://github.com/zhemuse/qqq/tree/feat/05-ink-tui-and-release">Code Agent 101：从 120 行代码到一个 Coding Agent</a> · <a href="posts/code-agent-101/code-agent-101.pptx">PPT 下载</a></td></tr>
     <tr><td><a href="posts/react-source-code-diagrams/README.md">react 的源码不过是几张图而已</a></td></tr>
     <tr><td><a href="posts/claude-code-ai-native-development/README.md">Claude Code AI 原生开发：从创造者到社区的完整方法论</a></td></tr>
     <tr><td><a href="posts/using-ai-at-work/README.md">如何在工作中使用ai</a></td></tr>
