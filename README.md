@@ -14,7 +14,7 @@
     <tr><td><a href="posts/claude-code-ai-native-development/README.md">Claude Code AI 原生开发：从创造者到社区的完整方法论</a></td></tr>
     <tr><td><a href="posts/using-ai-at-work/README.md">如何在工作中使用ai</a></td></tr>
     <tr><td><a href="posts/redux-toolkit-in-wechat-miniprogram/README.md">如何在小程序中使用redux toolkit</a></td></tr>
-    <tr><td>产品</td><td>暂无文章</td></tr>
+    <tr><td>产品</td><td><a href="posts/%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1.md">交互设计</a></td></tr>
     <tr><td>自己</td><td><a href="posts/frontend-interviews-december-2023/README.md">2023寒冬12月前端面试经历分享，腾讯阿里海康...</a></td></tr>
   </tbody>
 </table>
