@@ -21,3 +21,5 @@
 - 「用 `$bitbucket-pr` 把这个 PR 压缩合并。」
 
 同一套 Skill 可以跨 Bitbucket 仓库使用。分支约定、标题风格和检查规则仍由各仓库决定。
+
+[查看和下载 `bitbucket-pr` Skill](https://github.com/zhemuse/ai-wiki/blob/main/skills/bitbucket-pr/SKILL.md)。
