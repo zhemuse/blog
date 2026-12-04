@@ -6,7 +6,10 @@
   </thead>
   <tbody>
     <tr>
-      <td rowspan="6">技术</td>
+      <td rowspan="7">技术</td>
+      <td><a href="posts/bitbucket-pr-skill/README.md">把 Bitbucket PR 流程做成一个 Codex Skill</a></td>
+    </tr>
+    <tr>
       <td><a href="posts/tanstack-start-enterprise-frontend-architecture/README.md">TanStack Start 企业级前端架构与目录设计</a></td>
     </tr>
     <tr><td><a href="https://github.com/zhemuse/qqq/tree/feat/05-ink-tui-and-release">Code Agent 101：从 120 行代码到一个 Coding Agent</a> · <a href="posts/code-agent-101/code-agent-101.pptx">PPT 下载</a></td></tr>
