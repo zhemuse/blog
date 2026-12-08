@@ -6,7 +6,10 @@
   </thead>
   <tbody>
     <tr>
-      <td rowspan="7">技术</td>
+      <td rowspan="8">技术</td>
+      <td><a href="posts/rbac-permission-design/README.md">RBAC 权限设计：Django 授权、React 权限组件与菜单</a></td>
+    </tr>
+    <tr>
       <td><a href="posts/bitbucket-pr-skill/README.md">把 Bitbucket PR 流程做成一个 Codex Skill</a></td>
     </tr>
     <tr>
